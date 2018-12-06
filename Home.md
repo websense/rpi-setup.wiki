@@ -56,8 +56,8 @@ Welcome to the rpi-setup wiki!
 # Set MQTT configuration
 * The MQTT configuration is stored in /boot/mqtt.config
 * Example
- asdfsad
- asdfa
+-asdfsad
+-asdfa
 
 
 
