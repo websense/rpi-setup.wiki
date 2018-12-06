@@ -8,12 +8,11 @@ Welcome to the rpi-setup wiki!
 * Plug in SD card in Pi and start to access via ssh with user pi and passwod raspberry
  (IP address of Pi can be detected by Router or PC program Angry IP)
 * Update Pi
-
-1. sudo -s
-1. apt-get update
-1. apt-get upgrade
-1. apt-get install oracle-java8-jdk (optional if Java is required)
-1. reboot
+  1. sudo -s
+  1. apt-get update
+  1. apt-get upgrade
+  1. apt-get install oracle-java8-jdk (optional if Java is required)
+  1. reboot
 * Configure Pi
 1. sudo raspi-config
 1. Change User Password
