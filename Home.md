@@ -8,6 +8,7 @@ Welcome to the rpi-setup wiki!
 * Plug in SD card in Pi and start to access via ssh with user pi and passwod raspberry
  (IP address of Pi can be detected by Router or PC program Angry IP)
 * Update Pi
+
 1. sudo -s
 1. apt-get update
 1. apt-get upgrade
