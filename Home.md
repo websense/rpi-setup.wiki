@@ -13,14 +13,15 @@ Welcome to the rpi-setup wiki!
 1. apt-get install oracle-java8-jdk (optional if Java is required)
 1. reboot
 * Configure Pi
-- sudo raspi-config
-- Change User Password
-- Boot to console
-- Change localisation
-    - add de_de utf-8
-    - default de ???
-    - Timezone Berlin
-- VRAM to 16Mb
+1. sudo raspi-config
+1. Change User Password
+1. Boot to console
+1. Change localisation
+1.     add de_de utf-8
+1.     default de ???
+1.     Timezone Berlin
+1. VRAM to 16MB
+
 
 
 
