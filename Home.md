@@ -33,6 +33,10 @@ Welcome to the rpi-setup wiki!
 * Example: java  -jar /home/pi/b4j/Non_UI_test.jar &
 # Configure read-only file system
 * See https://learn.adafruit.com/read-only-raspberry-pi/  (GPIO halt and jumper at boot not used)
+* If required to switch from read-only to read-write by
+ * sudo mount -o remount,rw /
+ * sudo mount -o remount,rw /boot
+
 
 
 
