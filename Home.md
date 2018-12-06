@@ -6,6 +6,7 @@ Welcome to the rpi-setup wiki!
 * Copy image on SD card (e.g. with Win32DiskImager)
 * Plug in SD card in PC and create empty file ssh in /boot to enable ssh access
 * Plug in SD card in Pi and start (access via ssh with user pi and passwod raspberry)
+* IP address of Pi can be detected by Router (see Webinterface) or PC program Angry IP
 * Update Pi
 1. sudo -s
 1. apt-get update
@@ -21,6 +22,17 @@ Welcome to the rpi-setup wiki!
 1. default de ???
 1. Timezone Berlin
 1. VRAM to 16MB
+
+# Add Wifi
+* sudo nano /etc/wpa_supplicant/wpa_supplicant.conf
+* Add access point
+network={
+    ssid="123"
+    psk="456"
+}
+
+
+
 # Installation b4j (only for development required)
 * login
 * mkdir b4j
@@ -28,14 +40,19 @@ Welcome to the rpi-setup wiki!
 * ln -s /tmp /home/pi/b4j/tempjars
 * wget www.b4x.com/b4j/files/b4j-bridge.jar
 * sudo java -jar b4j-bridge.jar 
+
 # Autorun program at startup
 * sudo nano /etc/rc.local and enter path and filename
 * Example: java  -jar /home/pi/b4j/Non_UI_test.jar &
+
 # Configure read-only file system
 * See https://learn.adafruit.com/read-only-raspberry-pi/  (GPIO halt and jumper at boot not used)
 * If required to switch from read-only to read-write by
  * sudo mount -o remount,rw /
  * sudo mount -o remount,rw /boot
+
+
+
 
 
 
