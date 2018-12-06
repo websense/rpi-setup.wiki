@@ -5,8 +5,8 @@ Welcome to the rpi-setup wiki!
 * Download Raspbian Strecht Lite from https://www.raspberrypi.org/downloads/raspbian/
 * Copy image on SD card (e.g. with Win32DiskImager)
 * Plug in SD card in PC and create empty file ssh in /boot to enable ssh access
-* Plug in SD card in Pi and start (access via ssh with user pi and passwod raspberry)
-* IP address of Pi can be detected by Router (see Webinterface) or PC program Angry IP
+* Plug in SD card in Pi and start to access via ssh with user pi and passwod raspberry
+ (IP address of Pi can be detected by Router or PC program Angry IP)
 * Update Pi
 1. sudo -s
 1. apt-get update
@@ -30,8 +30,7 @@ Welcome to the rpi-setup wiki!
     ssid="123"
     psk="456"
 }`
-
-
+* Reconfigure the interface by `wpa_cli -i wlan0 reconfigure`
 
 # Installation b4j (only for development required)
 * login
