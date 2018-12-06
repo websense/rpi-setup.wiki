@@ -31,7 +31,7 @@ Welcome to the rpi-setup wiki!
     psk="456"
 }`
 * Reconfigure the interface by `wpa_cli -i wlan0 reconfigure`
-
+* If this does not work then `sudo pkill wpa_supplicant` and `sudo wpa_supplicant -i wlan0 -c wpa_supplicant.conf`
 # Installation b4j (only for development required)
 * login
 * mkdir b4j
@@ -48,6 +48,9 @@ Welcome to the rpi-setup wiki!
 * See https://learn.adafruit.com/read-only-raspberry-pi/  (GPIO halt and jumper at boot not used)
 * If required to switch from read-only to read-write by
  `sudo mount -o remount,rw /` or `sudo mount -o remount,rw /boot`
+
+# Setup MQTT broker at Amazon
+* 
 
 
 
