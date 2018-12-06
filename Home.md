@@ -17,9 +17,9 @@ Welcome to the rpi-setup wiki!
 1. Change User Password
 1. Boot to console
 1. Change localisation
-1.     add de_de utf-8
-1.     default de ???
-1.     Timezone Berlin
+1. add de_de utf-8
+1. default de ???
+1. Timezone Berlin
 1. VRAM to 16MB
 
 
