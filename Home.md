@@ -30,6 +30,12 @@ Welcome to the rpi-setup wiki!
 * sudo java -jar b4j-bridge.jar 
 # Autorun program at startup
 * sudo nano /etc/rc.local and enter path and filename
+* Example: java  -jar /home/pi/b4j/Non_UI_test.jar &
+# Configure read-only file system
+* See https://learn.adafruit.com/read-only-raspberry-pi/  (GPIO halt and jumper at boot not used)
+
+
+
 
 
 
