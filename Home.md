@@ -7,11 +7,11 @@ Welcome to the rpi-setup wiki!
 * Plug in SD card in PC and create empty file ssh in /boot to enable ssh access
 * Plug in SD card in Pi and start (access via ssh with user pi and passwod raspberry)
 * Update Pi
-- sudo -s
-- apt-get update
-- apt-get upgrade
-- apt-get install oracle-java8-jdk (optional if Java is required)
-- reboot
+1. sudo -s
+1. apt-get update
+1. apt-get upgrade
+1. apt-get install oracle-java8-jdk (optional if Java is required)
+1. reboot
 * Configure Pi
 - sudo raspi-config
 - Change User Password
