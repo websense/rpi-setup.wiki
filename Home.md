@@ -26,10 +26,10 @@ Welcome to the rpi-setup wiki!
 # Add Wifi
 * sudo nano /etc/wpa_supplicant/wpa_supplicant.conf
 * Add access point
-network={
+`network={
     ssid="123"
     psk="456"
-}
+}`
 
 
 
