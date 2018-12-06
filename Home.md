@@ -4,6 +4,26 @@ Welcome to the rpi-setup wiki!
 
 * Download Raspbian Strecht Lite from https://www.raspberrypi.org/downloads/raspbian/
 * Copy image on SD card (e.g. with Win32DiskImager)
-* Plug in SD card in PC and create empty file ssh in /boot
+* Plug in SD card in PC and create empty file ssh in /boot to enable ssh access
+* Plug in SD card in Pi and start (access via ssh with user pi and passwod raspberry)
+* Update Pi
+sudo -s
+apt-get update
+apt-get upgrade
+apt-get install oracle-java8-jdk (optional if Java is required)
+reboot
+* Configure Pi
+sudo raspi-config
+- Change User Password
+- Boot to console
+- Change localisation
+    - add de_de utf-8
+    - default de ???
+    - Timezone Berlin
+- VRAM to 16Mb
+
+
+
+
 
 
