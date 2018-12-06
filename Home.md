@@ -22,11 +22,15 @@ Welcome to the rpi-setup wiki!
 1. Timezone Berlin
 1. VRAM to 16MB
 # Installation b4j (only for development required)
+* login
 * mkdir b4j
 * cd b4j
 * ln -s /tmp /home/pi/b4j/tempjars
 * wget www.b4x.com/b4j/files/b4j-bridge.jar
 * sudo java -jar b4j-bridge.jar 
+# Autorun program at startup
+* sudo nano /etc/rc.local and enter path and filename
+
 
 
 
