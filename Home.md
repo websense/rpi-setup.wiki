@@ -46,8 +46,9 @@ Welcome to the rpi-setup wiki!
 
 # Configure read-only file system
 * See https://learn.adafruit.com/read-only-raspberry-pi/  (GPIO halt and jumper at boot not used)
-* If required to switch from read-only to read-write enter
- `sudo mount -o remount,rw /` or `sudo mount -o remount,rw /boot`
+* If required to switch from read-only to read-write enter    
+ `sudo mount -o remount,rw /`    
+ `sudo mount -o remount,rw /boot`
 
 # Setup MQTT broker at Amazon
 * 
