@@ -60,7 +60,7 @@ Welcome to the rpi-setup wiki!
  tcp://m5678.cloudmqtt.com:12345    
  Username    
  Password    
- Topic_extension
+ Topic_extension`
 * Description: On cloundmqtt this will lead to the following messages
 * Username-Heartbeat  (every minute with timestamp followed by 1234)
 * Username-Topic_extension (when new data arrives via USB virtual com port)
