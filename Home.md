@@ -65,7 +65,7 @@ Welcome to the rpi-setup wiki!
 Username-Heartbeat  (every minute with timestamp followed by 1234)    
 Username-Topic_extension (when new data arrives via USB virtual com port)    
 
-sudo reboot when completed
+* sudo reboot when completed
 
 
  
