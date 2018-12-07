@@ -56,10 +56,10 @@ Welcome to the rpi-setup wiki!
 # Set MQTT configuration
 * The MQTT configuration is stored in /boot/mqtt.config
 * Example    
- 1234
- tcp://m5678.cloudmqtt.com:12345
- Username
- Password
+ `1234    
+ tcp://m5678.cloudmqtt.com:12345    
+ Username    
+ Password    
  Topic_extension
 * Description: On cloundmqtt this will lead to the following messages
 * Username-Heartbeat  (every minute with timestamp followed by 1234)
