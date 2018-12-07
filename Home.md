@@ -55,7 +55,7 @@ Welcome to the rpi-setup wiki!
 
 # Set MQTT configuration
 * The MQTT configuration is stored in /boot/mqtt.config
-* Example
+* Example    
  1234
  tcp://m5678.cloudmqtt.com:12345
  Username
